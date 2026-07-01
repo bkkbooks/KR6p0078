@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6p0078/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 淨土五會念佛略法事儀讚
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T47/T47n1983.xml
+    old_id: T47n1983
+hash: sha256:363029d58516e51dcee5e2797b9c577aa73832052effea944357d8bbc607d774
